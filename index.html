@@ -1025,7 +1025,7 @@ UNITS.push(
   activities: ["ex-asset-cost", "ex-depreciation", "ex-revising-depreciation", "ex-disposals", "ex-intangibles"],
   concepts: [
     { h: "What goes into cost", body: `
-      <p>The cost of a capital asset includes every reasonable cost to get it ready to use: purchase price, freight, installation, testing and non-refundable taxes. Recoverable HST is not part of cost.</p>
+      <p>The cost of a capital asset includes every reasonable cost to get it ready to use: purchase price, freight, installation and testing.</p>
       <p>A <b>capital expenditure</b> (like a new engine that extends the asset's life) is added to the asset. A <b>revenue expenditure</b> (like a routine oil change) is an expense.</p>
       <p>Land is never depreciated, because it does not wear out.</p>` },
     { h: "Three depreciation methods", body: `
@@ -1074,8 +1074,8 @@ UNITS.push(
         ${je([["","Cash",9500,""],["","Accumulated Depreciation—Equipment",22000,""],["","Equipment","",30000],["","Gain on Disposal","",1500]])}` }
   ],
   practice: [
-    { q: "Equipment priced at $24,000 plus $800 freight, $1,200 installation and 13% recoverable HST. What is its cost?",
-      a: "$24,000 + $800 + $1,200 = <b>$26,000</b>. The recoverable HST is not part of cost." },
+    { q: "Equipment priced at $24,000 plus $800 freight, $1,200 installation and a $300 repair after a careless worker damaged it while unloading. What is its cost?",
+      a: "$24,000 + $800 + $1,200 = <b>$26,000</b>. The $300 repair is an expense, because it was not a reasonable cost of getting the equipment ready." },
     { q: "A van costs $40,000, residual $4,000, life 4 years. Find year 2 depreciation using double-declining-balance.",
       a: "Rate 50%. Year 1: $20,000 (NBV $20,000). Year 2: $20,000 × 50% = <b>$10,000</b>." },
     { q: "The equipment in the last example (cost $30,000, accumulated depreciation $22,000) is sold for $6,000. Record the entry.",
@@ -1086,8 +1086,8 @@ UNITS.push(
       a: "$60,000 ÷ 120,000 = $0.50 per hour × 15,000 = <b>$7,500</b>." }
   ],
   quiz: [
-    { q: "Which cost is NOT part of the cost of new equipment?", o: ["Freight to deliver it", "Installation", "Recoverable HST", "Testing before use"], a: 2,
-      why: "Recoverable HST is claimed back from the government." },
+    { q: "Which cost is NOT part of the cost of new equipment?", o: ["Freight to deliver it", "Installation", "A routine repair a year after it was installed", "Testing before use"], a: 2,
+      why: "Repairs after the asset is in use are revenue expenditures, so they are expensed." },
     { q: "Which asset is not depreciated?", o: ["Building", "Land", "Equipment", "Vehicles"], a: 1,
       why: "Land does not wear out." },
     { q: "Cost $30,000, residual $6,000, life 6 years. Straight-line depreciation:", o: ["$5,000", "$4,000", "$6,000", "$3,000"], a: 1,
