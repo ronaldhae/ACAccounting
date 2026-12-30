@@ -7,10 +7,9 @@ Everything lives in one file, `index.html`, so there are no folders to upload.
 
 1. Open the ACAccounting repository on GitHub.
 2. Choose **Add file > Upload files** and upload `index.html` (it replaces the old one).
-3. Optional: upload the Appleby crest as `crest.png` beside `index.html`. It appears in the top right corner. Until then that spot stays empty.
-4. Choose **Commit changes**.
-5. In **Settings > Pages**, set the source to **Deploy from a branch**, branch **main**, folder **/ (root)**.
-6. The site updates at your Pages address a minute or two later.
+3. Choose **Commit changes**.
+4. The repository publishes with GitHub Actions (the Pages workflow in `.github/workflows`), so every upload to **main** goes live on its own.
+5. The site updates at your Pages address a minute or two later.
 
 ## What students see
 
@@ -24,5 +23,6 @@ Everything lives in one file, `index.html`, so there are no folders to upload.
 The source files are in the `src` folder of the zip:
 
 - `content-g11.js` and `content-g12.js` hold each unit's notes, examples, practice and quiz.
-- `activities/` holds the interactive activities.
+- `activities/` holds the interactive activities. The `ex-` pages are made by `tools/make_exercises.py`.
+- `img/crest.jpg` is the crest shown in the header.
 - `python3 tools/build.py` rebuilds `dist/index.html` from them.
